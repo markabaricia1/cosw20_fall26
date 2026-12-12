@@ -1,0 +1,17 @@
+* {
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+
+h1 {
+  color: rgb(52, 184, 52);
+  font-size: 150%;
+}
+
+P {
+  color: red;
+  font-size: 150%;
+}
+body {
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+}

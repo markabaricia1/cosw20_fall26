@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tailwind CSS Documentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    
+   
+<nav id="navbar">
+  <header>Tailwind CSS Guide</header>
+
+  <a class="nav-link" href="#Introduction">Introduction</a>
+  <a class="nav-link" href="#Getting_Started">Getting Started</a>
+  <a class="nav-link" href="#Utility_Classes">Utility Classes</a>
+  <a class="nav-link" href="#Responsive_Design">Responsive Design</a>
+  <a class="nav-link" href="#Customization">Customization</a>
+</nav>
+
+
+    
+    <main id="main-doc">
+
+        <section class="main-section" id="Introduction">
+            <header>Introduction</header>
+
+            <p>Tailwind CSS is a CSS framework that helps developers style websites.</p>
+            <p>Instead of writing a lot of CSS in a separate file, you can use classes directly in HTML.</p>
+            <p>It makes it easier to design websites without creating many custom CSS rules.</p>
+
+            <code>class="text-blue-500"</code>
+
+            <ul>
+                <li>Easy to use once you learn the classes.</li>
+                <li>Helps save time when designing websites.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Getting_Started">
+            <header>Getting Started</header>
+
+            <p>To get started with Tailwind CSS, you first need to set it up in your project.</p>
+            <p>You can install it using npm if you have Node.js installed.</p>
+
+            <code>npm install tailwindcss</code>
+
+            <p>You can also use the Tailwind CSS Play CDN to experiment with it in a simple HTML file.</p>
+
+            <code>&lt;script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"&gt;&lt;/script&gt;</code>
+
+            <ul>
+                <li>Install Node.js for a local project.</li>
+                <li>Use the CDN for basic experiments.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Utility_Classes">
+            <header>Utility Classes</header>
+
+            <p>Utility classes are small classes that control how an element looks.</p>
+            <p>For example, you can change text color, background color, and spacing using these classes.</p>
+
+            <code>class="bg-blue-500"</code>
+            <code>class="text-white"</code>
+            <code>class="p-4"</code>
+
+            <p>You can combine multiple classes on the same HTML element.</p>
+
+            <ul>
+                <li>Use p-4 to add padding.</li>
+                <li>Use text-center to center text.</li>
+                <li>Use rounded-lg to make rounded corners.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Responsive_Design">
+            <header>Responsive Design</header>
+
+            <p>Responsive design makes a website look good on different screen sizes.</p>
+            <p>Tailwind has special classes that let you change styles depending on the screen size.</p>
+
+            <code>class="text-sm md:text-lg"</code>
+
+            <p>The md: part means the style will apply at the medium breakpoint and larger.</p>
+            <p>This is useful when making websites for phones, tablets, and computers.</p>
+
+            <ul>
+                <li>sm: is used for small screens.</li>
+                <li>md: is used for medium screens.</li>
+                <li>lg: is used for large screens.</li>
+            </ul>
+        </section>
+
+        <section class="main-section" id="Customization">
+            <header>Customization</header>
+
+            <p>Tailwind CSS also allows developers to customize their designs.</p>
+            <p>You can change colors, fonts, spacing, and other styles to fit your website.</p>
+
+            <code>bg-purple-500</code>
+            <code>font-bold</code>
+
+            <p>Customization helps make a website look different from other websites.</p>
+
+            <ul>
+                <li>Choose your own colors.</li>
+                <li>Change font styles.</li>
+                <li>Adjust spacing and layouts.</li>
+            </ul>
+        </section>
+
+    </main>
+
+</body>
+</html>

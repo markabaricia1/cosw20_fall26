@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Hotdog Survey</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <header>
+      <h1 id="title">How Many People Like Hotdogs?</h1>
+    </header>
+
+    <main>
+      <p id="description">
+        This survey is about people's opinions and preferences about hotdogs.
+      </p>
+
+      <img src="img/hotdogpic.jpg" alt="A hotdog" />
+
+      <form id="survey-form">
+        <label id="name-label" for="name">Your name</label>
+        <input id="name" type="text" placeholder="Enter your name" required />
+
+        <label id="email-label" for="email">Your email</label>
+        <input
+          id="email"
+          type="email"
+          placeholder="Enter your email"
+          required
+        />
+
+        <label id="number-label" for="number">How many hotdogs can you eat?</label>
+        <input
+          id="number"
+          type="number"
+          min="1"
+          max="100"
+          placeholder="Enter a number"
+          required
+        />
+
+        <label for="dropdown">Do you like hotdogs?</label>
+        <select id="dropdown">
+          <option value="yes">Yes</option>
+          <option value="no">No</option>
+        </select>
+
+        <p>How often do you eat hotdogs?</p>
+
+        <label>
+          <input type="radio" name="frequency" value="weekly" />
+          Once a week
+        </label>
+
+        <label>
+          <input type="radio" name="frequency" value="monthly" />
+          A few times a month
+        </label>
+
+        <p>What toppings do you like?</p>
+
+        <label>
+          <input type="checkbox" name="toppings" value="ketchup" />
+          Ketchup
+        </label>
+
+        <label>
+          <input type="checkbox" name="toppings" value="mustard" />
+          Mustard
+        </label>
+
+        <textarea placeholder="Enter your comments"></textarea>
+
+        <input id="submit" type="submit" value="Submit" />
+      </form>
+    </main>
+
+    <footer>
+      <p>Mark Abaricia | COSW 20 | Fall 2026</p>
+    </footer>
+  </body>
+</html>

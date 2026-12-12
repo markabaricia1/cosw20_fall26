@@ -1,0 +1,125 @@
+/* start your css file here */
+@import url('https://fonts.googleapis.com/css2?family=Chicle&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* set the default styles for the body */
+body {
+  font-family: "Google Sans Flex", sans-serif;
+  line-height: 1.5;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #fff8e7;
+  color: #333;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  text-decoration: none;
+}
+
+header {
+  background: #258EA6;
+  padding: 15px;
+  display: flex;
+  justify-content: center;
+}
+
+.site-logo {
+  color: rgb(251, 253, 253);
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.site-logo-icon {
+  width: 75px;
+  height: 75px;
+}
+
+.site-logo__name {
+  font-size: 3rem;
+  font-weight: bold;
+  font-family: "Boldonse", system-ui;
+}
+
+/* Nav styling */
+
+nav {
+  background: #f77f00;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  padding: 0.75rem;
+}
+
+nav a {
+  color: white;
+  font-weight: bold;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+}
+
+nav a:hover {
+  background: #d62828;
+}
+
+/* Main Menu Styling */
+
+main {
+  padding: 1.5rem;
+}
+
+h1 {
+  text-align: center;
+  color: #258EA6;
+  margin-bottom: 1.5rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+section {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  flex: 1 1 300px; 
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+ gap: 1.5rem;
+}
+
+section h2 {
+  color: #258EA6;
+}
+
+/* footer styling */
+
+footer {
+  background: #333;
+  color: white;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+}
