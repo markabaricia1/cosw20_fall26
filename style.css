@@ -8,15 +8,17 @@ html {
 }
 
 :root {
-    --background: #f5f1e9;
-    --card: #fffdf9;
-    --dark: #252d2b;
-    --text: #343936;
-    --muted: #777c75;
-    --accent: #bd684d;
-    --accent-dark: #985039;
-    --border: #e5ded2;
-    --soft-green: #e6ebe3;
+    --background: #111613;
+    --header: #090d0b;
+    --card: #1c241f;
+    --card-hover: #252f29;
+    --dark: #f0eee7;
+    --text: #e2e5df;
+    --muted: #b0bbb2;
+    --accent: #d58b68;
+    --accent-light: #e8aa88;
+    --border: #354139;
+    --soft-green: #202c25;
 }
 
 body {
@@ -27,42 +29,47 @@ body {
     line-height: 1.7;
 }
 
+
 header {
     position: relative;
     overflow: hidden;
     text-align: center;
-    background-color: var(--dark);
-    color: #fffdf9;
-    padding: 75px 20px 60px;
+    background-color: var(--header);
+    color: #f5f1e9;
+    padding: 85px 20px 65px;
+    border-bottom: 1px solid var(--border);
 }
 
 header::before {
     content: "";
     position: absolute;
-    width: 350px;
-    height: 350px;
-    border: 1px solid rgba(255, 255, 255, 0.1);
+    width: 380px;
+    height: 380px;
+    border: 1px solid rgba(213, 139, 104, 0.12);
     border-radius: 50%;
-    top: -190px;
+    top: -220px;
     right: -100px;
     pointer-events: none;
 }
 
 header h1 {
     font-family: Georgia, "Times New Roman", serif;
-    font-size: clamp(42px, 7vw, 68px);
+    font-size: clamp(42px, 7vw, 70px);
     font-weight: normal;
     letter-spacing: -2px;
-    margin: 0 0 10px;
+    margin: 0 0 12px;
+    color: #f5f1e9;
 }
 
 header p {
-    color: #d6c5b5;
+    color: #c5a995;
     font-size: 14px;
     letter-spacing: 3px;
     text-transform: uppercase;
     margin: 0;
 }
+
+
 
 nav {
     display: flex;
@@ -73,11 +80,11 @@ nav {
 }
 
 nav a {
-    color: #fffdf9;
+    color: #e8e8df;
     text-decoration: none;
     font-size: 14px;
-    padding: 9px 18px;
-    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 9px 19px;
+    border: 1px solid #424b43;
     border-radius: 30px;
     transition: background-color 0.25s,
                 color 0.25s,
@@ -87,13 +94,15 @@ nav a {
 nav a:hover {
     background-color: var(--accent);
     border-color: var(--accent);
-    color: white;
+    color: #17120f;
 }
 
 nav a:focus-visible {
-    outline: 3px solid #e8b49e;
+    outline: 3px solid var(--accent-light);
     outline-offset: 4px;
 }
+
+
 
 main {
     width: 100%;
@@ -106,6 +115,7 @@ section {
     margin-bottom: 75px;
     scroll-margin-top: 25px;
 }
+
 
 
 section h2 {
@@ -132,8 +142,10 @@ section > p {
     margin-bottom: 25px;
 }
 
+
 #about {
     background-color: var(--soft-green);
+    border: 1px solid var(--border);
     border-left: 5px solid var(--accent);
     border-radius: 6px 16px 16px 6px;
     padding: 35px 40px;
@@ -147,9 +159,10 @@ section > p {
     max-width: 800px;
     font-size: 17px;
     line-height: 1.9;
-    color: #4c534e;
+    color: #d2d9d1;
     margin-bottom: 0;
 }
+
 
 
 .project-container {
@@ -170,19 +183,19 @@ section > p {
     border-radius: 12px;
     padding: 28px;
     min-height: 290px;
-    box-shadow: 0 4px 12px rgba(40, 40, 30, 0.04);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.18);
     transition: transform 0.25s,
+                background-color 0.25s,
                 box-shadow 0.25s,
                 border-color 0.25s;
     counter-increment: project-card;
 }
 
-
 .project-card::before {
     content: counter(project-card, decimal-leading-zero);
     display: inline-block;
-    color: var(--accent);
-    background-color: #f5e9e1;
+    color: var(--accent-light);
+    background-color: #382a23;
     padding: 5px 11px;
     border-radius: 5px;
     font-size: 12px;
@@ -193,31 +206,34 @@ section > p {
 
 .project-card:hover {
     transform: translateY(-7px);
-    border-color: #d5a28e;
-    box-shadow: 0 12px 25px rgba(40, 40, 30, 0.1);
+    background-color: var(--card-hover);
+    border-color: var(--accent);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
 }
+
 
 
 .project-card h3 {
     font-family: Georgia, "Times New Roman", serif;
-    color: var(--dark);
+    color: #f1ede4;
     font-size: 21px;
     font-weight: normal;
-    line-height: 1.35;
+    line-height: 1.4;
     margin: 0 0 12px;
 }
 
 .project-card p {
-    color: var(--muted);
+    color: #bac4bb;
     font-size: 14px;
     line-height: 1.8;
     margin: 0 0 24px;
 }
 
+
 .project-card a {
     display: inline-block;
     margin-top: auto;
-    color: var(--accent-dark);
+    color: var(--accent-light);
     text-decoration: none;
     font-size: 13px;
     font-weight: bold;
@@ -233,8 +249,8 @@ section > p {
 }
 
 .project-card a:hover {
-    color: var(--dark);
-    border-color: var(--dark);
+    color: #fff0e5;
+    border-color: #fff0e5;
 }
 
 .project-card a:hover::after {
@@ -242,25 +258,34 @@ section > p {
 }
 
 .project-card a:focus-visible {
-    outline: 3px solid var(--accent);
+    outline: 3px solid var(--accent-light);
     outline-offset: 5px;
     border-radius: 3px;
 }
 
 
+/* =====================================
+   FOOTER
+===================================== */
+
 footer {
-    background-color: var(--dark);
-    color: #fffdf9;
+    background-color: var(--header);
+    color: #f5f1e9;
     text-align: center;
     padding: 30px 20px;
+    border-top: 1px solid var(--border);
 }
 
 footer p {
     margin: 5px;
     font-size: 13px;
-    color: #d6c5b5;
+    color: #b9a99c;
 }
 
+
+/* =====================================
+   TABLET RESPONSIVE DESIGN
+===================================== */
 
 @media (max-width: 900px) {
 
@@ -298,7 +323,6 @@ footer p {
     nav a {
         font-size: 12px;
         padding: 8px 13px;
-        margin: 0;
     }
 
     main {
